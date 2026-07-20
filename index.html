@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Your Name — Chemist • Data Analyst • Educator</title>
+  <link href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <meta name="description" content="Portfolio — Chemist, Data Analyst, and Educator. Interactive projects, publications, and contact." />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#">Your Name</a>
+      <nav class="nav" id="nav">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+        <a class="btn" href="#resume">Resume</a>
+      </nav>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-inner">
+        <div class="hero-text">
+          <h1>I'm Your Name</h1>
+          <p class="lead">Chemist • Data Analyst • Educator — I turn chemical data into insight and teach others to do the same.</p>
+          <p class="ctas">
+            <a class="btn primary" href="resume.pdf" id="resume">Download CV</a>
+            <a class="btn outline" href="mailto:you@example.com">Contact</a>
+          </p>
+        </div>
+        <div class="hero-image">
+          <div class="photo-placeholder">Photo</div>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="section">
+      <div class="container">
+        <h2>About</h2>
+        <p class="muted">I am a chemist with experience in analytical methods and a passion for data-driven research. I work with experimental datasets, build statistical models, and present results in clear, reproducible formats. I also teach undergraduate and graduate students, focusing on data literacy in chemistry.</p>
+      </div>
+    </section>
+
+    <section id="skills" class="section dark">
+      <div class="container">
+        <h2>Skills</h2>
+        <ul class="skills-grid">
+          <li>Analytical Chemistry & Instrumentation</li>
+          <li>Python, pandas, scikit-learn</li>
+          <li>Data Visualization (Plotly, D3)</li>
+          <li>SQL & Data Wrangling</li>
+          <li>Teaching & Curriculum Design</li>
+          <li>Reproducible Notebooks & MDX</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="projects" class="section">
+      <div class="container">
+        <h2>Selected Projects</h2>
+        <div class="projects-grid" id="projectsGrid">
+          <!-- Project cards will be injected by JS from projects.json -->
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section dark">
+      <div class="container">
+        <h2>Contact</h2>
+        <p>For inquiries, collaboration, or teaching opportunities, reach out via:</p>
+        <ul class="contact-list">
+          <li>Email: <a href="mailto:you@example.com">you@example.com</a></li>
+          <li>LinkedIn: <a href="#">linkedin.com/in/your-profile</a></li>
+          <li>GitHub: <a href="#">github.com/your-username</a></li>
+        </ul>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <small>© Your Name — Chemist, Data Analyst, Educator</small>
+      <nav class="footer-nav">
+        <a href="#">Privacy</a>
+        <a href="#">Terms</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
