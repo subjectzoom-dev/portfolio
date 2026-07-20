@@ -6,18 +6,18 @@
   <title>Your Name — Chemist • Data Analyst • Educator</title>
   <link href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
-  <meta name="description" content="Portfolio — Chemist, Data Analyst, and Educator. Interactive projects, publications, and contact." />
+  <meta name="description" content="Portfolio for a chemist, data analyst, and educator blending scientific rigor with data storytelling." />
 </head>
 <body>
   <header class="site-header">
     <div class="container header-inner">
-      <a class="brand" href="#">Your Name</a>
+      <a class="brand" href="#"><span>Y</span>Muhammad Arslan</a>
       <nav class="nav" id="nav">
         <a href="#about">About</a>
         <a href="#skills">Skills</a>
         <a href="#projects">Projects</a>
         <a href="#contact">Contact</a>
-        <a class="btn" href="#resume">Resume</a>
+        <a class="btn btn-small outline" href="#contact">Let’s Talk</a>
       </nav>
       <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">☰</button>
     </div>
@@ -27,69 +27,121 @@
     <section class="hero">
       <div class="container hero-inner">
         <div class="hero-text">
-          <h1>I'm Your Name</h1>
-          <p class="lead">Chemist • Data Analyst • Educator — I turn chemical data into insight and teach others to do the same.</p>
-          <p class="ctas">
-            <a class="btn primary" href="resume.pdf" id="resume">Download CV</a>
-            <a class="btn outline" href="mailto:you@example.com">Contact</a>
-          </p>
+          <p class="eyebrow">Chemist • Data Analyst • Educator</p>
+          <h1>I turn scientific complexity into clear insight.</h1>
+          <p class="lead">I blend analytical chemistry, modern data methods, and teaching to make research more thoughtful, measurable, and understandable.</p>
+          <div class="ctas">
+            <a class="btn primary" href="#projects">See My Work</a>
+            <a class="btn outline" href="mailto:you@example.com">Email Me</a>
+          </div>
+          <ul class="hero-highlights">
+            <li>Experimental analysis</li>
+            <li>Data storytelling</li>
+            <li>Instructional design</li>
+          </ul>
         </div>
-        <div class="hero-image">
-          <div class="photo-placeholder">Photo</div>
+
+        <div class="hero-card">
+          <div class="hero-card-inner">
+            <div class="profile-badge">YN</div>
+            <h3>Profile Snapshot</h3>
+            <p>Research-driven, data-informed, and focused on practical outcomes.</p>
+            <div class="stat-grid">
+              <div>
+                <strong>8+</strong>
+                <span>Years in science and data</span>
+              </div>
+              <div>
+                <strong>100%</strong>
+                <span>Clear communication focus</span>
+              </div>
+            </div>
+          </div>
         </div>
       </div>
     </section>
 
     <section id="about" class="section">
-      <div class="container">
-        <h2>About</h2>
-        <p class="muted">I am a chemist with experience in analytical methods and a passion for data-driven research. I work with experimental datasets, build statistical models, and present results in clear, reproducible formats. I also teach undergraduate and graduate students, focusing on data literacy in chemistry.</p>
+      <div class="container about-grid">
+        <div class="card">
+          <h2>About</h2>
+          <p class="muted">I am a chemist with a strong foundation in analytical thinking and a growing expertise in data analysis. My work connects laboratory discipline with modern tools such as Python, SQL, and visualization, helping teams convert complex information into actionable stories. I also mentor and teach, making technical concepts accessible and practical.</p>
+        </div>
+        <div class="card">
+          <h2>What I bring</h2>
+          <ul class="tag-list">
+            <li>Analytical chemistry</li>
+            <li>Data wrangling</li>
+            <li>Visualization</li>
+            <li>Research communication</li>
+            <li>Teaching & mentoring</li>
+          </ul>
+        </div>
       </div>
     </section>
 
-    <section id="skills" class="section dark">
+    <section id="skills" class="section">
       <div class="container">
-        <h2>Skills</h2>
-        <ul class="skills-grid">
-          <li>Analytical Chemistry & Instrumentation</li>
-          <li>Python, pandas, scikit-learn</li>
-          <li>Data Visualization (Plotly, D3)</li>
-          <li>SQL & Data Wrangling</li>
-          <li>Teaching & Curriculum Design</li>
-          <li>Reproducible Notebooks & MDX</li>
-        </ul>
+        <h2>Core Skills</h2>
+        <div class="skills-grid">
+          <div class="card">
+            <h3>Scientific Practice</h3>
+            <ul class="tag-list">
+              <li>Analytical methods</li>
+              <li>Method validation</li>
+              <li>Experiment design</li>
+            </ul>
+          </div>
+          <div class="card">
+            <h3>Data Analysis</h3>
+            <ul class="tag-list">
+              <li>Python</li>
+              <li>pandas</li>
+              <li>scikit-learn</li>
+              <li>SQL</li>
+            </ul>
+          </div>
+          <div class="card">
+            <h3>Teaching & Communication</h3>
+            <ul class="tag-list">
+              <li>Curriculum design</li>
+              <li>Workshops</li>
+              <li>Presentations</li>
+            </ul>
+          </div>
+        </div>
       </div>
     </section>
 
     <section id="projects" class="section">
       <div class="container">
-        <h2>Selected Projects</h2>
-        <div class="projects-grid" id="projectsGrid">
-          <!-- Project cards will be injected by JS from projects.json -->
+        <h2>Selected Work</h2>
+        <div class="projects-grid" id="projectsGrid"></div>
+      </div>
+    </section>
+
+    <section id="contact" class="section">
+      <div class="container contact-grid">
+        <div class="card">
+          <h2>Let’s connect</h2>
+          <p class="muted">I’m interested in collaborations, research support, data projects, and teaching opportunities.</p>
+        </div>
+        <div class="card">
+          <ul class="contact-list">
+            <li>Email: <a href="mailto:you@example.com">you@example.com</a></li>
+            <li>LinkedIn: <a href="#">linkedin.com/in/your-profile</a></li>
+            <li>GitHub: <a href="#">github.com/your-username</a></li>
+          </ul>
         </div>
       </div>
     </section>
-
-    <section id="contact" class="section dark">
-      <div class="container">
-        <h2>Contact</h2>
-        <p>For inquiries, collaboration, or teaching opportunities, reach out via:</p>
-        <ul class="contact-list">
-          <li>Email: <a href="mailto:you@example.com">you@example.com</a></li>
-          <li>LinkedIn: <a href="#">linkedin.com/in/your-profile</a></li>
-          <li>GitHub: <a href="#">github.com/your-username</a></li>
-        </ul>
-      </div>
-    </section>
-
   </main>
 
   <footer class="site-footer">
     <div class="container footer-inner">
-      <small>© Your Name — Chemist, Data Analyst, Educator</small>
+      <small>© <span id="year"></span> Your Name — Chemist, Data Analyst, Educator</small>
       <nav class="footer-nav">
-        <a href="#">Privacy</a>
-        <a href="#">Terms</a>
+        <a href="#">Built for the terminal</a>
       </nav>
     </div>
   </footer>

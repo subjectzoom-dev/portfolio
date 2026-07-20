@@ -1,0 +1,26 @@
+[
+  {
+    "title": "Analytical QC Dashboard",
+    "description": "Built a reproducible reporting workflow for lab data using Python, SQL, and Plotly to track quality indicators across batches.",
+    "tags": ["Python", "SQL", "Visualization"],
+    "link": "#contact"
+  },
+  {
+    "title": "Teaching Lab Analytics Series",
+    "description": "Created teaching materials that help students connect chemistry experiments with data interpretation and statistical thinking.",
+    "tags": ["Teaching", "Notebooks", "Communication"],
+    "link": "#contact"
+  },
+  {
+    "title": "Research Insight Notebook",
+    "description": "Turned messy experimental data into a clean, interactive notebook that highlights trends and makes findings easier to discuss.",
+    "tags": ["pandas", "Jupyter", "Research"],
+    "link": "#contact"
+  },
+  {
+    "title": "Curriculum Design for Data Literacy",
+    "description": "Designed a learner-centered curriculum that strengthens scientific reasoning, visualization, and evidence-based communication.",
+    "tags": ["Curriculum", "Education", "Strategy"],
+    "link": "#contact"
+  }
+]
